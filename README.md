@@ -7,6 +7,10 @@ stops your discord.py bot from just failing. slow commands, crashes, dead button
 ```
 pip install git+https://github.com/HanaHamamato/nofail
 ```
+or just:
+```
+pip install nofail
+```
 
 ## start
 
